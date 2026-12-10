@@ -23,7 +23,7 @@
     "@types/jest": "^25.2.3",
     "jest-config": "^26.4.2",
     "onchange": "^7.0.2",
-    "serve": "^11.3.2",
+    "serve": "^14.2.8",
     "ts-jest": "^25.5.1"
   },
   "dependencies": {
